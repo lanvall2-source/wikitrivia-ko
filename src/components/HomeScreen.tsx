@@ -151,6 +151,17 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             <li>불멸의 챔피언스: 올림픽과 월드컵의 명장면 스포츠 역사</li>
           </ul>
         </article>
+
+        {/* 법적 사업자 고시 */}
+        <div className="mt-4 pt-3 border-t border-slate-800/60 text-[10px] text-slate-500 space-y-0.5">
+          <p>
+            <strong className="text-slate-400 font-semibold">서비스 운영사: 트리니티 (Trinity)</strong> | 대표자: 김성우 | 사업자등록번호: 412-11-52425
+          </p>
+          <p>
+            사업장: 서울특별시 광진구 용마산로32길 23, 301호 | 통신판매업 / 전자상거래 | 문의: lanvall2@gmail.com
+          </p>
+          <p className="text-slate-600">© {new Date().getFullYear()} 트리니티 (Trivio). All rights reserved.</p>
+        </div>
       </footer>
     </div>
   );
