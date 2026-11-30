@@ -1498,5 +1498,605 @@
     "tmi": "혼성 단체전, 여자 단체전, 개인전을 모두 석권하며 올림픽 양궁 역사상 최초의 3관왕 대기록을 수립했습니다.",
     "imageUrl": null,
     "imageCredit": null
+  },
+  {
+    "id": "kr_26",
+    "title": "광개토대왕, 백제 아신왕 굴복 및 영락(永樂) 연호 사용",
+    "year": 396,
+    "category": "korea",
+    "theme": "korea",
+    "tmi": "영락(永樂)이라는 독자적인 연호를 사용하며 한반도 중부와 만주 일대를 호령한 고구려 전성기를 본격화했습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "kr_27",
+    "title": "김춘추 & 김유신, 나당군사동맹 체결로 삼국통일 기틀 마련",
+    "year": 648,
+    "category": "korea",
+    "theme": "korea",
+    "tmi": "백제와 고구려의 협공에 몰린 신라가 당나라 장안에 사신으로 가 군사 동맹을 맺으며 한반도 정세의 거대한 전환점을 만들었습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "kr_28",
+    "title": "강감찬 장군, 거란 10만 대군 궤멸 (귀주대첩)",
+    "year": 1019,
+    "category": "korea",
+    "theme": "korea",
+    "tmi": "제3차 여요전쟁에서 거란 소배압의 10만 철갑기병을 귀주 벌판에서 포위 섬멸하며 동아시아 세력 균형을 확립했습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "kr_29",
+    "title": "일연 스님, 민족의 서사시 '삼국유사' 집필 완성",
+    "year": 1281,
+    "category": "korea",
+    "theme": "korea",
+    "tmi": "단군신화부터 고대 설화, 향가, 불교 신앙을 집대성하여 몽골 침략기에 고려인의 민족적 자긍심을 고취했습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "kr_30",
+    "title": "신사임당 & 율곡 이이, 조선 유학사상의 꽃을 피우다",
+    "year": 1536,
+    "category": "korea",
+    "theme": "korea",
+    "tmi": "강릉 오죽헌에서 태어난 율곡 이이는 십만양병설을 역설한 대학자이며, 어머니 신사임당은 조선 최고의 여류 서화가로 꼽힙니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "kr_31",
+    "title": "허준, 동양 의학의 정수 '동의보감' 편찬 완성",
+    "year": 1610,
+    "category": "korea",
+    "theme": "korea",
+    "tmi": "임진왜란 직후 백성들이 쉽게 구할 수 있는 조선의 약초로 질병을 다스릴 수 있도록 집대성한 유네스코 세계기록유산입니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "kr_32",
+    "title": "김정호, 대동여지도 목판본 완성 (22첩 전국 지도)",
+    "year": 1861,
+    "category": "korea",
+    "theme": "korea",
+    "tmi": "펼치면 건물 3층 높이에 달하는 22첩 접이식 지도로, 백두산에서 제주도까지 산줄기와 도로망을 정밀하게 새겨 넣었습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "kr_33",
+    "title": "윤봉길 의사, 상하이 훙커우 공원 폭탄 의거",
+    "year": 1932,
+    "category": "korea",
+    "theme": "korea",
+    "tmi": "물통 폭탄으로 일왕 생일 행사장의 일제 군 수뇌부를 폭사시켜 중국 장제스가 100만 대군보다 위대하다고 극찬했습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "kr_34",
+    "title": "포항제철소(POSCO) 제1고로 첫 쇳물 생산 (철강 강국 도약)",
+    "year": 1973,
+    "category": "korea",
+    "theme": "korea",
+    "tmi": "영일만 모래벌판에서 박태준 회장의 제철보국 정신으로 대한민국 최초의 쇳물을 쏟아내며 중화학공업의 기적을 열었습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "kr_35",
+    "title": "누리호(KSLV-II), 순수 우리 기술로 우주 발사 최종 성공",
+    "year": 2022,
+    "category": "korea",
+    "theme": "korea",
+    "tmi": "설계부터 제작, 시험, 발사까지 100% 독자 기술로 1톤급 실용 위성을 우주 궤도에 올리며 세계 7대 우주 강국에 진입했습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "wo_26",
+    "title": "함무라비 왕, 인류 최초의 성문법 '함무라비 법전' 반포",
+    "year": -1754,
+    "category": "world_history",
+    "theme": "world",
+    "tmi": "'눈에는 눈, 이에는 이'라는 동해보복 원칙으로 유명한 고대 메소포타미아 바빌로니아 제국의 법전입니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "wo_27",
+    "title": "마라톤 전투, 그리스 아테네 중장보병의 페르시아 격퇴",
+    "year": -490,
+    "category": "world_history",
+    "theme": "world",
+    "tmi": "전령 페이디피데스가 승전보를 전하기 위해 아테네까지 42.195km를 쉬지 않고 달렸다는 전설에서 마라톤 경주가 유래했습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "wo_28",
+    "title": "클레오파트라 7세 사망 & 로마 제정 성립 (악티움 해전)",
+    "year": -31,
+    "category": "world_history",
+    "theme": "world",
+    "tmi": "프톨레마이오스 왕조의 마지막 여왕 클레오파트라가 자결하고, 옥타비아누스가 아우구스투스 황제에 오르며 팍스 로마나가 열렸습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "wo_29",
+    "title": "로마 콜로세움(플라비우스 원형극장) 준공",
+    "year": 80,
+    "category": "world_history",
+    "theme": "world",
+    "tmi": "최대 5만 명을 수용해 검투사 경기와 모의 해전을 펼쳤던 고대 로마 건축 공학의 최고봉입니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "wo_30",
+    "title": "잔 다르크, 오를레앙 포위전 승리로 프랑스를 구원하다",
+    "year": 1429,
+    "category": "world_history",
+    "theme": "world",
+    "tmi": "백년전쟁의 패색이 짙던 시기, 신의 계시를 받은 17세 시골 소녀가 프랑스군을 이끌고 영국군을 패주시켰습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "wo_31",
+    "title": "레오나르도 다 빈치, 불멸의 명작 '모나리자' 완성",
+    "year": 1503,
+    "category": "world_history",
+    "theme": "world",
+    "tmi": "윤곽선을 부드럽게 흐리는 스푸마토 기법을 극대화하여 신비로운 미소를 완성한 르네상스 최고 걸작입니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "wo_32",
+    "title": "인도 타지마할(Taj Mahal), 무굴 제국 순백 대리석 묘당 완공",
+    "year": 1653,
+    "category": "world_history",
+    "theme": "world",
+    "tmi": "샤 자한 황제가 세상을 떠난 아내 뭄타즈 마할을 추모하기 위해 2만여 명의 장인을 동원해 22년간 지은 세계 7대 불가사의입니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "wo_33",
+    "title": "초호화 여객선 타이타닉호 침몰 참사 (북대서양 빙산 충돌)",
+    "year": 1912,
+    "category": "world_history",
+    "theme": "world",
+    "tmi": "'신도 침몰시킬 수 없다'던 당시 세계 최대 여객선이 처녀항해 중 빙산과 충돌해 1,500여 명이 희생되었습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "wo_34",
+    "title": "체르노빌 원자력 발전소 폭발 사고 (인류 최악의 원전 참사)",
+    "year": 1986,
+    "category": "world_history",
+    "theme": "world",
+    "tmi": "우크라이나 체르노빌 4호기 폭발로 막대한 방사능이 유럽 전역으로 확산되며 국제 원자력 안전 체계에 경종을 울렸습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "wo_35",
+    "title": "미국 9·11 테러 (세계무역센터 쌍둥이 빌딩 붕괴)",
+    "year": 2001,
+    "category": "world_history",
+    "theme": "world",
+    "tmi": "납치된 민간 여객기가 뉴욕 맨해튼 쌍둥이 빌딩과 미 국방부에 충돌하여 3,000여 명이 사망하고 21세기 테러와의 전쟁이 시작되었습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "pop_26",
+    "title": "찰리 채플린, 무성영화의 금자탑 '모던 타임즈' 개봉",
+    "year": 1936,
+    "category": "films",
+    "theme": "popculture",
+    "tmi": "거대한 톱니바퀴에 낀 채 렌치를 돌리는 공장 노동자의 비극을 유쾌한 슬랩스틱 코미디로 비판한 불후의 명작입니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "pop_27",
+    "title": "오드리 헵번 주연, 영화 '로마의 휴일' 개봉",
+    "year": 1953,
+    "category": "films",
+    "theme": "popculture",
+    "tmi": "헵번 숏컷과 베스파 스쿠터 열풍을 전 세계에 일으키며 풋풋한 24세 오드리 헵번을 단숨에 세계적인 스타로 만들었습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "pop_28",
+    "title": "스티븐 스필버그, 서머 블록버스터의 시초 '죠스(Jaws)' 개봉",
+    "year": 1975,
+    "category": "films",
+    "theme": "popculture",
+    "tmi": "두 음으로 조여오는 존 윌리엄스의 음악과 함께 전 세계 해수욕장을 공포로 몰아넣은 최초의 와이드 릴리즈 영화입니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "pop_29",
+    "title": "영화 '백 투 더 퓨처(Back to the Future)' 개봉",
+    "year": 1985,
+    "category": "films",
+    "theme": "popculture",
+    "tmi": "드로리안 스포츠카를 타고 시속 88마일로 시간 여행을 떠나는 마티 맥플라이의 모험을 다룬 SF 타임슬립 코미디의 바이블입니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "pop_30",
+    "title": "서태지와 아이들, '난 알아요' 데뷔 (현대 K-POP의 개막)",
+    "year": 1992,
+    "category": "music",
+    "theme": "popculture",
+    "tmi": "MBC 신인 발굴 무대에서 78점 혹평을 받았으나, 브레이크 댄스와 한국어 랩으로 가요계의 판도를 180도 바꿨습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "pop_31",
+    "title": "디즈니 클래식 애니메이션 '라이온 킹(The Lion King)' 개봉",
+    "year": 1994,
+    "category": "films",
+    "theme": "popculture",
+    "tmi": "엘튼 존의 음악과 아프리카 대자연의 장엄함을 담은 하쿠나 마타타 정신으로 디즈니 르네상스의 황금기를 장식했습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "pop_32",
+    "title": "영화 '매트릭스(The Matrix)', 불릿 타임 시각효과 혁명",
+    "year": 1999,
+    "category": "films",
+    "theme": "popculture",
+    "tmi": "키아누 리브스가 허리를 젖혀 총알을 피하는 360도 카메라 촬영 기법으로 21세기 액션 시각특수효과의 새 지평을 열었습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "pop_33",
+    "title": "크리스토퍼 놀란 감독, 꿈속의 꿈을 다룬 '인셉션' 개봉",
+    "year": 2010,
+    "category": "films",
+    "theme": "popculture",
+    "tmi": "타인의 꿈에 들어가 생각을 훔치는 독창적인 설정과 마지막 돌아가는 팽이 토템 열린 결말로 전 세계에 신드롬을 낳았습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "pop_34",
+    "title": "소녀시대 'Gee', 뮤직뱅크 9주 연속 1위 역대 대기록",
+    "year": 2009,
+    "category": "music",
+    "theme": "popculture",
+    "tmi": "컬러풀한 스키니진과 중독성 넘치는 셔플 댄스로 전 국민을 매료시키며 2세대 걸그룹 전성기를 열었습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "pop_35",
+    "title": "신카이 마코토 감독, 극장판 애니메이션 '너의 이름은.' 개봉",
+    "year": 2016,
+    "category": "films",
+    "theme": "popculture",
+    "tmi": "시공간이 뒤바뀐 시골 소녀 미츠하와 도시 소년 타키의 기적 같은 인연을 래드윔프스 OST와 함께 그려내어 아시아 전역을 울렸습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "gm_26",
+    "title": "아타리, 세계 최초의 상업적 비디오 게임 '퐁(PONG)' 출시",
+    "year": 1972,
+    "category": "games",
+    "theme": "games",
+    "tmi": "전자 탁구공을 라켓으로 튕겨내는 단순한 게임이었지만, 주점에 설치한 첫 기계의 동전통이 넘쳐 고장 날 정도로 초대박을 쳤습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "gm_27",
+    "title": "알렉세이 파지트노프, 모스크바에서 '테트리스' 개발",
+    "year": 1984,
+    "category": "games",
+    "theme": "games",
+    "tmi": "소련 과학원 연구원이 테트로미노 블록을 정리하는 퍼즐로 고안하여 닌텐도 게임보이에 탑재되면서 전 인류를 홀렸습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "gm_28",
+    "title": "블리자드, 액션 RPG의 전설 '디아블로 2(Diablo II)' 출시",
+    "year": 2000,
+    "category": "games",
+    "theme": "games",
+    "tmi": "조폭넥, 삥바바 등 무수한 스킬 빌드와 메피스토 파밍 러시로 2000년대 초반 전국 PC방을 밤샘 사냥 열풍으로 이끌었습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "gm_29",
+    "title": "밸브, 택티컬 FPS의 교과서 '카운터 스트라이크' 출시",
+    "year": 2000,
+    "category": "games",
+    "theme": "games",
+    "tmi": "하프라이프의 유저 모드로 시작해 폭탄 해체와 인질 구출이라는 현대 5대5 팀플레이 FPS e스포츠의 표준이 되었습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "gm_30",
+    "title": "라이엇 게임즈, '리그 오브 레전드(LoL)' 북미 정식 출시",
+    "year": 2009,
+    "category": "games",
+    "theme": "games",
+    "tmi": "소환사의 협곡에서 펼쳐지는 5대5 대전으로 세계 최고 권위의 롤드컵과 불멸의 영웅 페이커(Faker)를 낳았습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "gm_31",
+    "title": "스마트폰 터치 게임 열풍의 시작 '앵그리버드(Angry Birds)' 출시",
+    "year": 2009,
+    "category": "games",
+    "theme": "games",
+    "tmi": "정전식 터치스크린의 새총 당기기 물리 엔진을 완벽하게 활용하여 피처폰에서 스마트폰으로의 게임 세대교체를 이끌었습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "gm_32",
+    "title": "너티독, 포스트 아포칼립스 명작 '더 라스트 오브 어스' 발매",
+    "year": 2013,
+    "category": "games",
+    "theme": "games",
+    "tmi": "동충하초 변종 곰팡이 아포칼립스 세계관에서 조엘과 엘리의 서사를 영화 이상의 깊이로 그려내어 PS3 최고의 걸작으로 남았습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "gm_33",
+    "title": "나이언틱, 현실을 누비는 증강현실(AR) '포켓몬 GO' 출시",
+    "year": 2016,
+    "category": "games",
+    "theme": "games",
+    "tmi": "국내 정식 발매 전 속초에서 포켓몬이 잡힌다는 소식에 전국의 트레이너들이 속초행 버스를 매진시키는 기현상을 낳았습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "gm_34",
+    "title": "블리자드, 디지털 카드 배틀 '하스스톤' 모바일 글로벌 출시",
+    "year": 2015,
+    "category": "games",
+    "theme": "games",
+    "tmi": "워크래프트 영웅들을 위트 있는 카드 배틀로 녹여내어 디지털 수집형 카드 게임(CCG)의 글로벌 대유행을 주도했습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "gm_35",
+    "title": "호요버스, 오픈월드 어드벤처 '원신(Genshin Impact)' 출시",
+    "year": 2020,
+    "category": "games",
+    "theme": "games",
+    "tmi": "모바일과 PC, 콘솔을 넘나드는 방대한 티바트 대륙 오픈월드로 글로벌 서브컬처 게임 시장의 역대급 흥행 기록을 세웠습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "tc_26",
+    "title": "갈릴레오 갈릴레이, 천체망원경으로 목성 4대 위성 발견",
+    "year": 1610,
+    "category": "science",
+    "theme": "tech",
+    "tmi": "지구가 우주의 중심이라는 천동설을 정면으로 반박하고 지동설의 결정적 증거를 인류 역사상 최초로 관측했습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "tc_27",
+    "title": "찰스 다윈, 진화론을 담은 '종의 기원' 출간",
+    "year": 1859,
+    "category": "science",
+    "theme": "tech",
+    "tmi": "갈라파고스 군도 등 비글호 탐사 연구를 바탕으로 자연선택에 의한 생물 진화의 원리를 밝혀 과학계에 대격변을 일으켰습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "tc_28",
+    "title": "마리 퀴리, 방사성 원소 라듐(Radium)과 폴로늄 발견",
+    "year": 1898,
+    "category": "science",
+    "theme": "tech",
+    "tmi": "여성 최초의 노벨상 수상자이자 물리학상과 화학상을 모두 수상한 유일한 인물로 현대 핵물리학의 기틀을 마련했습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "tc_29",
+    "title": "소련 유리 가가린, 인류 최초로 우주 비행 성공 (보스토크 1호)",
+    "year": 1961,
+    "category": "tech",
+    "theme": "tech",
+    "tmi": "'지구는 푸른빛이었다'는 명언을 남기며 108분간 지구 궤도를 비행한 인류 최초의 우주비행사입니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "tc_30",
+    "title": "소니, 휴대용 음악 혁명 '워크맨(Walkman TPS-L2)' 출시",
+    "year": 1979,
+    "category": "tech",
+    "theme": "tech",
+    "tmi": "거실 전축에서 벗어나 걸어 다니며 헤드폰으로 나만의 음악을 듣는 개인화 라이프스타일을 창조한 20세기 최고의 가전이었습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "tc_31",
+    "title": "허블 우주 망원경(HST), 우주왕복선 디스커버리호로 궤도 배치",
+    "year": 1990,
+    "category": "science",
+    "theme": "tech",
+    "tmi": "지구 대기의 왜곡 없이 심우주를 관측하여 우주의 팽창 속도와 수십억 년 전 은하들의 신비로운 모습을 인류에게 전했습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "tc_32",
+    "title": "리누스 토르발스, 오픈소스 운영체제 '리눅스(Linux)' 1.0 공개",
+    "year": 1994,
+    "category": "tech",
+    "theme": "tech",
+    "tmi": "핀란드의 대학생이 취미로 만든 커널이 현재 전 세계 슈퍼컴퓨터, 클라우드 서버, 안드로이드 스마트폰의 뼈대가 되었습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "tc_33",
+    "title": "지미 웨일스, 집단지성 온라인 백과사전 '위키피디아' 출범",
+    "year": 2001,
+    "category": "tech",
+    "theme": "tech",
+    "tmi": "전 세계 네티즌이 직접 집필하고 검증하는 자유 백과사전으로, 수백 년 역사의 브리태니커를 뛰어넘는 인류 최대 지식 창고가 되었습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "tc_34",
+    "title": "구글, 스마트폰 운영체제 '안드로이드(Android)' 1.0 발표",
+    "year": 2008,
+    "category": "tech",
+    "theme": "tech",
+    "tmi": "개방형 모바일 동맹(OHA)을 통해 소스를 무료 공개하며 애플 iOS와 함께 오늘날 전 세계 모바일 생태계를 양분했습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "tc_35",
+    "title": "제임스 웹 우주망원경(JWST), 심우주 최초 풀컬러 관측 사진 공개",
+    "year": 2022,
+    "category": "science",
+    "theme": "tech",
+    "tmi": "허블보다 100배 강력한 차세대 적외선 망원경으로 130억 년 전 빅뱅 직후 탄생한 태초의 은하들을 포착했습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "sp_26",
+    "title": "미국 프로농구 협회(NBA) 공식 출범",
+    "year": 1949,
+    "category": "sports",
+    "theme": "sports",
+    "tmi": "BAA와 NBL이 합병하여 오늘날 전 세계 수십억 농구 팬들을 열광시키는 최고의 프로 스포츠 리그로 출범했습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "sp_27",
+    "title": "농구 거인 윌트 체임벌린, NBA 한 경기 100득점 불멸의 대기록",
+    "year": 1962,
+    "category": "sports",
+    "theme": "sports",
+    "tmi": "뉴욕 닉스와의 단일 경기에서 혼자 100점을 퍼부으며 60여 년이 지난 지금까지도 누구도 깨지 못한 신화적 기록을 남겼습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "sp_28",
+    "title": "마이클 조던, '더 샷(The Shot)'과 시카고 불스의 1차 3연패",
+    "year": 1993,
+    "category": "sports",
+    "theme": "sports",
+    "tmi": "피닉스 선즈와의 파이널에서 승리를 확정 지으며 90년대 시카고 불스 황금 왕조를 완성하고 글로벌 농구 신드롬을 이끌었습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "sp_29",
+    "title": "타이거 우즈, 21세 나이로 마스터스 골프 역대 최연소 우승",
+    "year": 1997,
+    "category": "sports",
+    "theme": "sports",
+    "tmi": "2위와 무려 12타 차라는 압도적인 스코어로 오거스타 내셔널을 정복하며 골프 역사상 가장 위대한 황제의 등장을 알렸습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "sp_30",
+    "title": "프랑스 축구대표팀, 자국 월드컵 결승에서 브라질 꺾고 첫 우승",
+    "year": 1998,
+    "category": "sports",
+    "theme": "sports",
+    "tmi": "지네딘 지단이 결승전에서 헤더 멀티골을 꽂아 넣으며 디펜딩 챔피언 호나우두의 브라질을 3-0으로 완파했습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "sp_31",
+    "title": "마이클 펠프스, 베이징 올림픽 단일 대회 수영 8관왕 신화",
+    "year": 2008,
+    "category": "sports",
+    "theme": "sports",
+    "tmi": "출전한 전 종목에서 세계 신기록을 작성하며 금메달 8개를 독식해 마크 스피츠의 7관왕을 넘어선 역사상 최고 수영 황제입니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "sp_32",
+    "title": "페이커(Faker) 이상혁, 롤드컵(Worlds) 최초 통산 3회 우승",
+    "year": 2016,
+    "category": "sports",
+    "theme": "sports",
+    "tmi": "SK telecom T1을 이끌고 세계 최고 권위의 롤드컵에서 사상 첫 3관왕에 오르며 살아있는 e스포츠의 전설이 되었습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "sp_33",
+    "title": "평창 동계 올림픽 개막 & 여자 컬링 '팀 킴' 은메달 신화",
+    "year": 2018,
+    "category": "sports",
+    "theme": "sports",
+    "tmi": "'영미!' 신드롬을 낳으며 강호 일본과 스웨덴을 연파하고 한국 컬링 사상 최초의 올림픽 은메달을 목에 걸었습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "sp_34",
+    "title": "김연경의 투혼, 도쿄 올림픽 대한민국 여자 배구 4강 진출",
+    "year": 2021,
+    "category": "sports",
+    "theme": "sports",
+    "tmi": "터키와의 8강 5세트 혈투 끝에 '식빵 언니'의 압도적인 리더십으로 전력 열세를 딛고 기적 같은 4강 신화를 썼습니다.",
+    "imageUrl": null,
+    "imageCredit": null
+  },
+  {
+    "id": "sp_35",
+    "title": "페이커(Faker) 이상혁, 7년 만의 롤드컵 통산 4회 우승 대업",
+    "year": 2023,
+    "category": "sports",
+    "theme": "sports",
+    "tmi": "고척돔 결승전에서 WBG를 3-0으로 제압하고 '네 번째 우승은 우리 팀을 위한 것'이라며 10년 넘는 정점의 품격을 증명했습니다.",
+    "imageUrl": null,
+    "imageCredit": null
   }
 ]

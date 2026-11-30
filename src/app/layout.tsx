@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   referrer: 'no-referrer',
   title: '트리비오 (Trivio) | 시간순 타임라인 퀴즈 게임 - 한국사·세계사·영화·게임',
   description:
-    '세상의 모든 지식과 순간을 시간순으로 맞혀보세요! 한국사, 세계사, 영화, 음악, 비디오 게임, IT 기술, 스포츠까지 150종의 엄선된 사건 카드 타임라인 배치 퀴즈 게임 트리비오(Trivio). 100% 무료 무설치 PWA 웹게임.',
+    '세상의 모든 지식과 순간을 시간순으로 맞혀보세요! 한국사, 세계사, 영화, 음악, 비디오 게임, IT 기술, 스포츠까지 210종의 엄선된 사건 카드 타임라인 배치 퀴즈 게임 트리비오(Trivio). 100% 무료 무설치 PWA 웹게임.',
   keywords: [
     '트리비오',
     'Trivio',
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: '트리비오 (Trivio) | 시간순 타임라인 퀴즈 게임',
     description:
-      '역사, 영화, 음악, 게임, 테크, 스포츠! 3개의 목숨으로 150종의 시간 타임라인을 완성해보세요. 매일 새로운 데일리 챌린지 무료 플레이!',
+      '역사, 영화, 음악, 게임, 테크, 스포츠! 3개의 목숨으로 210종의 시간 타임라인을 완성해보세요. 매일 새로운 데일리 챌린지 무료 플레이!',
     url: 'https://wikitrivia-ko.vercel.app',
     siteName: '트리비오 (Trivio)',
     locale: 'ko_KR',
@@ -126,7 +126,7 @@ export default function RootLayout({
     },
     inLanguage: 'ko-KR',
     featureList: [
-      '150종의 엄선된 역사·문화·기술 사건 카드',
+      '210종의 엄선된 역사·문화·기술 사건 카드',
       '매일 새로운 10문제가 출제되는 데일리 챌린지',
       '한국사, 세계사, 팝컬처, 게임, 테크, 스포츠 6대 테마 덱',
       '연도 스포일러 없는 3D 카드 뒤집기 역사 배경 힌트',

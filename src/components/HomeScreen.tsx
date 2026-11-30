@@ -130,7 +130,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           </div>
           <div className="flex flex-col items-center">
             <span className="text-base mb-1">📚</span>
-            <span className="font-bold text-slate-300 text-[11px]">150종 사건 덱</span>
+            <span className="font-bold text-slate-300 text-[11px]">210종 사건 덱</span>
             <span className="text-[10px] text-slate-400">한국사·세계사·대중문화</span>
           </div>
         </div>
@@ -140,7 +140,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           <h2>트리비오(Trivio) - 한국어 타임라인 역사 상식 퀴즈 게임</h2>
           <p>
             위키트리비아(WikiTrivia)의 감성을 한국 사용자에 맞게 재해석한 타임라인 상식 퀴즈 게임입니다.
-            단군왕검 고조선 건국부터 현대 K-POP, 인공지능 역사까지 150종의 방대한 사건 카드를 올바른 시간순으로 배치해보세요.
+            단군왕검 고조선 건국부터 현대 K-POP, 인공지능 역사까지 210종의 방대한 사건 카드를 올바른 시간순으로 배치해보세요.
           </p>
           <ul>
             <li>한반도 5천년 실록: 한국사 주요 사건 순서 맞추기</li>
