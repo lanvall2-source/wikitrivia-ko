@@ -180,6 +180,13 @@ export default function RootLayout({
           rel="stylesheet"
           href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
         />
+        {/* 구글 애드센스 (Google AdSense) */}
+        <meta name="google-adsense-account" content="ca-pub-6673811107062081" />
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6673811107062081"
+          crossOrigin="anonymous"
+        />
         {/* 구조화된 데이터 (JSON-LD) */}
         <script
           type="application/ld+json"

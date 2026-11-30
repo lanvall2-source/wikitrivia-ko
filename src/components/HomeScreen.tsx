@@ -152,8 +152,47 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           </ul>
         </article>
 
+        {/* 패밀리 서비스 상호 연결 */}
+        <div className="mt-4 pt-3 border-t border-slate-800/60 flex flex-wrap items-center justify-center gap-3 text-[11px] text-slate-400">
+          <a
+            href="https://room-tetris.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-emerald-400 transition-colors"
+          >
+            룸테트리스 (가구배치)
+          </a>
+          <span className="text-slate-700">·</span>
+          <a
+            href="https://fix-note-alpha.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-teal-400 transition-colors"
+          >
+            고정비노트 (구독절약)
+          </a>
+          <span className="text-slate-700">·</span>
+          <a
+            href="https://eat-together-tau.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-blue-400 transition-colors"
+          >
+            잇투게더 (영양제체크)
+          </a>
+          <span className="text-slate-700">·</span>
+          <a
+            href="https://greenmate-plant-care.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-emerald-300 transition-colors"
+          >
+            금잔디은잔디 (반려식물)
+          </a>
+        </div>
+
         {/* 법적 사업자 고시 */}
-        <div className="mt-4 pt-3 border-t border-slate-800/60 text-[10px] text-slate-500 space-y-0.5">
+        <div className="mt-2 text-[10px] text-slate-500 space-y-0.5">
           <p>
             <strong className="text-slate-400 font-semibold">서비스 운영사: 트리니티 (Trinity)</strong> | 대표자: 김성우 | 사업자등록번호: 412-11-52425
           </p>
