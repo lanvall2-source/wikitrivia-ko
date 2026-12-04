@@ -87,10 +87,6 @@ export const metadata: Metadata = {
       'naver-site-verification': '494dec9680c99b9f0ea91bd99f50e4416fb5bd21',
     },
   },
-  other: {
-    'naver-site-verification': '494dec9680c99b9f0ea91bd99f50e4416fb5bd21',
-    'google-site-verification': 'MXxK7Skf_b4dZ_lDgqkenVyyTW97jUhCA5c1kDphQow',
-  },
 };
 
 export const viewport: Viewport = {
